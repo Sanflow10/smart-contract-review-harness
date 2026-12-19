@@ -1,0 +1,13 @@
+{
+  "name": "smart-contract-review-harness",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Runnable method and tooling for independent Solidity/EVM security review.",
+  "scripts": {
+    "test": "hardhat test"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "hardhat": "^2.22.17"
+  }
+}
